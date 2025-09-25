@@ -1,0 +1,7 @@
+package OOPs.lecture3.polymorphism;
+
+public class Square extends Shapes{
+    void area (){
+        System.out.println("Area is sides of square");
+    }
+}
